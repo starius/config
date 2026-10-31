@@ -223,6 +223,7 @@
         pkgs.electrum
         pkgs.feather
         pkgs.sparrow
+        pkgs.sideswap
         (pkgs.wine.override { pulseaudioSupport = true; })
 
         # IM.
