@@ -712,7 +712,7 @@
 /nix/store/slq0bpajkf5n95nhc0lm7a8f8vha8dw5-libselinux-3.11	sha256:0fib267hjysf9s2fk8r2rwa7s6s3cvwql54fqmr61ki4876jmwhy
 /nix/store/j2msxl05pphnvmfa74kpxc8hgws5r7qf-libshout-2.4.6	sha256:02v1q0fbbjqyny5bligds2p34f7c8wjjr5jhnrij2hkj0i171kj4
 /nix/store/z4ag8ysqs08vr3ja4yysr7vf89v83sgq-libshout-2.4.6	sha256:1n8jns718fvgaacvb39hblil9mz5bbwxch0cgsvii0519sgymaqa
-/nix/store/cwxgl7jqpp4m4b88irr5w3gwm7jsb43q-libsideswap-client-0-unstable-2026-02-16	sha256:00bgr4wxxgk144f6dbcl3lipf4bnvaryfn506wnkxysjlz5svs5q
+/nix/store/nxdhx5snsn5ccv2y342cb6h76sbfjr6p-libsideswap-client-0-unstable-2026-09-23	sha256:0h3xppm5nj6x7cippvpvvpjg80nblifwgl1yzwn7yqcjzhgkfv0y
 /nix/store/d4l69r5b0znvy0zyzx5v7ihgcb2vzqnn-libsigc++-2.12.1	sha256:017n7zhbry6xxw8fg3834qa5a8gkrzdhm37679zrd0c2zibpiw2w
 /nix/store/wjmbc6jr85dr3jjfi06r2mys79jj2fy9-libslirp-4.9.5	sha256:1v6lfl15w408ywhyfpqi7hr77p8yr42il43yg5f54659akl74hyp
 /nix/store/plwplfr99gn6bxii119spnrdbm834gsb-libsm-1.2.6	sha256:0l6m5z18lqssysf2xz7s6jzbg6f8z9pikbkmgd0x40prd48m98nh
@@ -1191,7 +1191,7 @@
 /nix/store/2sh1373a8mh2q4ip3f6j1p7rfj4s1dm8-python3.14-faster-whisper-1.2.1	sha256:0k70a72k48n4hvfyjar4nlnzbabpijhhj4iaw7wbaqwwm5yxjwbd
 /nix/store/3cs9a8jg4ppznl59f24xgh4yr03fqdji-python3.14-filelock-3.32.4	sha256:1d5g2iz3n9y3f673a4p0l2cz9dp4q8g9m755n0kkhxxwjbsqzyaz
 /nix/store/wv23bsan99hdags1rnyil6ix84kqba5p-python3.14-fonttools-4.63.0	sha256:05ppzj3wnj0c84xfa8aack617drfmvfpji6a956zf9vl2yg7b7n1
-/nix/store/s9ivvq4qq52spy0r08zxnhj690kacnqf-python3.14-fpdf2-2.8.9	sha256:0lccp0f06vpxpr52kvzvdxgk7hdxm353qkzakgpq124w4gcgpqyv
+/nix/store/5nj362mfdrhdxq08h8gfpyrrr1lkm99n-python3.14-fpdf2-2.8.9	sha256:1z623jjvl146bby7afpbs3q8xzh0khcw3xj756cv8c1afd7z9s18
 /nix/store/dhgna7qx2qvprhgx9b20chwqfr3aza7n-python3.14-frozenlist-1.8.0	sha256:1m441sdpp77qc1vi79g1mg6nxs50fcgl6kgdh99i4fr849w559xy
 /nix/store/gvcv21vp7c4ij558gsh9a389q4k3c747-python3.14-fsspec-2026.7.0	sha256:0qgjv6ag4ynjwdnlyy3brmws850svlm5dl8id2az8sw5n5brn6xr
 /nix/store/91cxpqcx65hddxq5gnhr7mpqdnwk8s5q-python3.14-gitdb-4.0.12	sha256:009fszmf3x4ajj6h7j1iina2pyw4ambn92njyd5x5ad22xy54sy0
@@ -1261,7 +1261,7 @@
 /nix/store/4aw0b1r41107hxx189w920c165klj7np-python3.14-noiseprotocol-0.3.1	sha256:1jizflk46hrbgs0z0ck3fl73115l737655fqa98n1kq4byvccy0f
 /nix/store/in2bg43hdbgv860w8k4dy4n0isynxd7w-python3.14-numba-0.67.0	sha256:1n1rk0c5zi4h88qy3pasgl4zqm1lhspxrb4gndaq098qmpgnp3qv
 /nix/store/9ssj9zy5nl7wm9jxzn65iykdq6mm3xpc-python3.14-numpy-2.5.3	sha256:00vi4ji6dc4xh99rf1kfi1mdjp4wiy8ll4ihnfmffn9iaqwdldc4
-/nix/store/agx36cbxmg4sir6c201ishr00szw26qz-python3.14-ocrmypdf-17.13.0	sha256:04n0n7kdcfayl9993k8a9z7j5b6pj1hbw3n9xnl0yyabzdfmnfx7
+/nix/store/xdlhvm0rvqgjgcvcz7bl6qrkmldgcf6w-python3.14-ocrmypdf-17.13.0	sha256:0612zn8x2i0khfm49lh36kkpfwvs4m36h4g5nr96d3pm4dwjq4x3
 /nix/store/c2b7aph5glgsb5sdpbnq500qc866hjkl-python3.14-olefile-0.47	sha256:1p5566yrnx9qrcf9zz3nn1iswl9rw7s832hylmx1qssx5p791xvw
 /nix/store/1h8sfza7vswr98nimiky44y7asn9107m-python3.14-onnxruntime-1.27.1	sha256:1vjnq97s0lj06pwxgzraix5ncqn2cbsz1k1npsaav1d3xnh1s879
 /nix/store/2g3nv3k7g394rz0qvkwaxxc2cg8xy5v2-python3.14-openai-whisper-20250625	sha256:0b2m4y8v83nxhdkycl4gqacma85k7khfbhf4k6w76jm2wkkv7i85
@@ -1442,7 +1442,7 @@
 /nix/store/g5mwj457dby2bi9z0pbiklbb4gxkwssb-qtwebchannel-6.12.0	sha256:0mpbvj4vhbqshgvpa7rfl98if7xmap2m86vmw8kmmm1aw027hkmc
 /nix/store/g87jj884gdl8slf924c0fvpz221g5mjz-qtwebengine-6.140.0-rc	sha256:0f34v4q2fnw6ngqiy47dwl1rwcv3mgv39c72qqvs28bb4w3xmv1c
 /nix/store/lyzcr3v9ki4pv25hgqgrsrpxg8v1bcrz-qtwebsockets-6.12.0	sha256:07ssphalcjghyz04hs2qm6b79ka8kxh9sibj6dv7vvh9wfjwl2ca
-/nix/store/zwcq15wf2nwv6z2cdpzsyhn9c2j85zzh-qubes-template-env	sha256:08g5kch4czm0qh62qf7lxli1l103x2njb3c69z1c4flgq0l0pkbp
+/nix/store/cmrm4qm6b1n8i34p6jg8cqwlgyqm3z4d-qubes-template-env	sha256:0vyamiy173761xa977rv8ydr3gc6w68k5yhnr2dv3xj4d6zj0rch
 /nix/store/vla2fac7a1hdvr24bpiay8ina2ki6g9q-quiet-9.0.2	sha256:02kgghb106hayi4n7z0s5qdzvpsi9zrl93b9yznl5pp1vd4kky68
 /nix/store/2cxc812q9rzh6grkg67ly8ipl7ad88g9-quiet-9.0.2-bwrap	sha256:15h6k2550zg1780fvcc2hyi89255vs8sfa9fv0xmv5qi8h8rlpk4
 /nix/store/dn6jwz2wxdsjjijhv82z3fsg8lxmh5w2-quiet-9.0.2-extracted	sha256:05d4pbks05lza3ni72wrib2hmqfscj856snrs5pn991qkq1p04ga
@@ -1502,7 +1502,7 @@
 /nix/store/vrkcq13zpnxxga89yz85sa8qgb7wrdwz-shadow-4.20.3-man	sha256:1c288wmmm1k7xjjgrhkz3glhq6jill3y5cx4v44arp1s1lw53fa1
 /nix/store/92y32awaiyp58scb9dbyvl3p8d0m5gxi-shadow-4.20.3-su	sha256:1j10lp1h4ikxwmvj6f9z4w1ckq9zlpyv1adqyr0sc2zqvkkl8bh1
 /nix/store/53xkgkp73q794srzdiny9n5zv1jsljgd-shared-mime-info-2.5.1	sha256:156dnm45jrax865ncvakvd1kbpwlgsxfr92pv68fps8z2yci1fs6
-/nix/store/ly9c83ilndiqcc82h9x57d5yrnnlbpik-sideswap-1.9.0	sha256:08wzzp17k9q14p0xwmsg3y4w0yd2wmw4r2ddv51cg0m8118m82k7
+/nix/store/9hlhbjc6fkl1sh20pjph5s9hyplh3z8r-sideswap-1.9.2	sha256:0qg3s7wv6dwsah9qvsyjkj4wd23pirkcda4s7iwfihiicc60i5rh
 /nix/store/r29zfp942nqqagx2d9img83id0l61h31-signal-desktop-8.32.0	sha256:1a0cp6pyiimbcsgj2bpzilw3kgknshns7q1pgi9crw99wgp6i7x4
 /nix/store/i3gz6v86drjzzf5q9887q5zcll0ybygv-simdjson-4.6.11	sha256:0j17m9izdp9kibzr0aj2swlhv16nbr4ss4xfia918325lrzp24pb
 /nix/store/3barrjjyf8n1yacihmf0p6f6767qvr0y-simdutf-9.2.1	sha256:0xmfl92z5s9w8im4v7xz8y8imfzq7k3ikkc8zlkw9lwkakwmh85i
