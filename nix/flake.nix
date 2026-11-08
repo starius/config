@@ -2,8 +2,8 @@
   description = "Pinned Nix environment for Qubes templates and Debian servers";
 
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/d357a2b54f0b6dc4aeb4e993190a52cf151b6f24";
-    rust-overlay.url = "github:oxalica/rust-overlay/c85ccd343087c57da6021cafa1647142ad03e32e";
+    nixpkgs.url = "github:NixOS/nixpkgs/58ba699f231fa495ace73f978717511ea0a17a70";
+    rust-overlay.url = "github:oxalica/rust-overlay/d3fe74269f2a6652437e21e78eb7e83be81f6982";
     rust-overlay.inputs.nixpkgs.follows = "nixpkgs";
   };
 
