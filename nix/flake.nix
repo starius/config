@@ -122,6 +122,7 @@
         pkgs.sshfs
         pkgs.gocryptfs
         pkgs.openvpn
+        pkgs.tailscale
         pkgs.sing-box
         pkgs.ffmpeg
         pkgs.imagemagick
