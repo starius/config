@@ -2,8 +2,8 @@
   description = "Pinned Nix environment for Qubes templates and Debian servers";
 
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/d9479961b0aad699cf4ab2f6b5b4d8751dabeaea";
-    rust-overlay.url = "github:oxalica/rust-overlay/2218bb2a9ebb59adb5280d7be8e67ac792d26a01";
+    nixpkgs.url = "github:NixOS/nixpkgs/5845f98838c97f955775009bea141c8e442b692c";
+    rust-overlay.url = "github:oxalica/rust-overlay/620b6d10bec8609fc1978eeab96076a56cbf8221";
     rust-overlay.inputs.nixpkgs.follows = "nixpkgs";
   };
 
@@ -228,8 +228,8 @@
         (pkgs.wine.override { pulseaudioSupport = true; })
 
         # IM.
-        # pkgs.keybase
-        # pkgs.kbfs
+        pkgs.keybase
+        pkgs.kbfs
         # pkgs.keybase-gui
         pkgs.telegram-desktop
         pkgs.ayugram-desktop
