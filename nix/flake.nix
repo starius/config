@@ -224,12 +224,12 @@
         pkgs.electrum
         pkgs.feather
         pkgs.sparrow
-        #pkgs.sideswap
+        pkgs.sideswap
         (pkgs.wine.override { pulseaudioSupport = true; })
 
         # IM.
-        pkgs.keybase
-        pkgs.kbfs
+        # pkgs.keybase
+        # pkgs.kbfs
         # pkgs.keybase-gui
         pkgs.telegram-desktop
         pkgs.ayugram-desktop

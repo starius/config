@@ -138,7 +138,6 @@
 /nix/store/v3dgl94adm0n2wyx451d96nw3c561hqh-curl-8.23.0-man	sha256:02q8qcakn4wh1zn7i8ncabqksy9nrd71krcm87xsvynyncv9ahj2
 /nix/store/jsw0xwbndi4g68zl9zs1yqasmpqaabjl-curl-impersonate-2.1.1	sha256:0fc2czs74plbbb6c7d1jpi1xrfwpn0w32b1189yw2cyb22sh2k1p
 /nix/store/jqxd064abw3xbqzj3nianwxqqwjy9nad-cutechess-1.5.1	sha256:1x9207jlgm85wk76cxkxh935w4gw60d0c85rp6pbr05kn62ywbla
-/nix/store/k4rwpcyzakl8y8lp5l6ivhd150cxsjp8-cyrus-sasl-2.1.28	sha256:19qj75z58r8g05aj9z2yfs96pa56949mbd825kadcv06fc3xcix5
 /nix/store/mv4hrhlqmsdbyw8iiz5yypwd57xbkh5m-d3-flame-graph-templates-4.1.3	sha256:1pf4i70ys1qqd5r2a57d1502gj8cxbm9qcfspkhb54b994238n9h
 /nix/store/f32aqbdhyqfkrhl4bizgqmlshz7r9qwp-dateutils-0.4.11	sha256:0dpjw781fsfipy3p85mafki4z133pljqsiz7wpd8jlraiaakjglw
 /nix/store/cjgv47l89f3hi7h244sb6a85kg6hy0wi-dav1d-1.5.3	sha256:01y6bv8q7rcq0rbl2agk13g19wdlz9byghpvzqhpzfj4xwlip6x3
@@ -333,7 +332,6 @@
 /nix/store/k9pmppn7xcyvnbd4i5n54sgdljc88da9-gnumake-4.4.1	sha256:1m234b0c84jadfxlcyvbcs8y9bn7yj6wvsrfp3q3ad8xicq5bly0
 /nix/store/a9ax2yz4p2p1kb20brnj9z4pdjy9bzk0-gnumake-4.4.1-man	sha256:17sa9s4v2idw22and63fdiicdscvb20nmjvmh24n2003kp9sffya
 /nix/store/acr8g3nnxg5jr62abj70gzpazyvq6xlg-gnumeric-1.12.62	sha256:1kczgxsk66mnica8vndna779d4c4yaq1kbgb3lj3x708b9hqqm0h
-/nix/store/03p8gr2kv22s5hdyki92qc5kvps7m4nx-gnupg-2.4.9	sha256:1gnv5c0kf1da6i4bf52cz006kdbwnbdxkxv7wdndjbb0xk5rypza
 /nix/store/l00wccqfzfwnh8vqzrcpn6iyjpb2qw87-gnuplot-6.0.6	sha256:1i0s3ckvqq2ggbpkmh4y5clrnlan01ssdd3rclzw70y98xq580s0
 /nix/store/xk4m40bir79r77dpd4fhn07mqglby6mx-gnused-4.10	sha256:1k5v4k1lxa7i386h93cr5qdb2bhp9shb3472mvqgwakfcq7d3xx3
 /nix/store/919gayi0mlpkq8691hja0a8m4szhzx40-gnutar-1.35	sha256:0qkxp52j67hljnykrrqk0cckgxzv89gkzkagqy3bf07bl2r7pghr
@@ -458,12 +456,10 @@
 /nix/store/ydg54b2n8c44pmy76ix21fzv6x7fc8jp-k9s-0.60.0	sha256:1wkzikah8mfvbqgdx7kic6g2rdja15rkv9lvjrmxwix2wsa9w1xd
 /nix/store/viwqnabclwpp366fl9l6fga6p0dq5x2r-karchive-6.32.0	sha256:17x108san6xrp23ayqwpc853fs2b98nrsyab61qij69b194ysn2f
 /nix/store/l3qyqv7n4k2md9a7qb9awgydfhdsxkjq-kbd-2.9.0	sha256:1bc1v01nbnrgpz11nahp1mx7f7y2931j3h98q0q8p3g42dpr8kqz
-/nix/store/3z3pfdjkr1mzvj5145652dcfnkkjhqpr-kbfs-6.6.3	sha256:1alnhhdl9aib9m881ls5dpzkqknw93n1zh11a3mgh307chwy7l8c
 /nix/store/5hbf5q91n480dr284sxji0si487mqvf6-kcoreaddons-6.32.0	sha256:0rsnm6n6ba6acllx98dlm980hm0ggym2y28kssdvrmg5gb17a59i
 /nix/store/3sdrvcns7682szzs3m3ckr3nilppli0a-keepassxc-2.8.0	sha256:0lhaaskjzi2wxn3gcnraykpl8qchvcr2kfjp3nb0z5lipaqwrvs0
 /nix/store/lczlq1s9hzyh4rhrfqbvw2lqwyh8a7vl-keepassxc-2.8.0-man	sha256:0wqanpgf63ny07hw0d9gpzin46q4icfj7rlkl3ilfjwm850zyqz9
 /nix/store/070ccxd0d80z66md9v6fdnp20yr4cdv2-kexec-tools-2.0.32	sha256:1a4yq4aahsa0rf6jq0cw4m2q5mmsxk9ijwvx51dksaix90b9dpqc
-/nix/store/zi5b8wgxj9hw2k0n0dgfmhh5x8bd4xiq-keybase-6.6.3	sha256:09sbpbwcwsnzmvqyr0zwfb5w6m8lw90m93vz53mqqln6hrfgscgw
 /nix/store/n8s7mkmqqj1dg8swq0p71l6mibby1ncj-keyutils-1.6.3-lib	sha256:0ip0r3b1yii3ksphhzmd4vmcxscfjxyngc8hr31brzyj8lqcrkcb
 /nix/store/z6j4j9x26mjfkwv4hfzvzp3k4xvaisj4-keyutils-1.6.3-lib	sha256:0dbslpy7rms7dccxxsjhd9zwwxbqsd8682b53p750aiv6a2zsp34
 /nix/store/7q5aj3f1gxmn5kmlydh8khnb9n53avrk-kimageformats-6.32.0	sha256:0k79jq8a846hqkq3h1gg0i9qk1af6n1kg9kh34w6mhr1f7a3gyx0
@@ -510,7 +506,6 @@
 /nix/store/9ia6kxman3d1067zpwv6ldninxghvz9a-libarchive-3.8.10-lib	sha256:1h8dmyz1b37iznzzadyrdhx0bazhmvgsikj8lw5n55nfnl1hsqxj
 /nix/store/j82wgwfxzai72zlbyiwcbzz03jazc606-libass-0.17.5	sha256:1qyam095ydpfxid7q4jnbcp7plgg3w1i2pmnavhd8fmq6dqndlq4
 /nix/store/l4kp2phjpbzhis8abmz40j1jkc4kv94p-libass-0.17.5	sha256:1cac9sr0cv7rzkacnpw3f18z31l5klc6i08gmcsckfhkp2mfn7i8
-/nix/store/bmhysq9451ccd7xd8rcw146yjkaclpcr-libassuan-3.0.2	sha256:06zay59yq9jg6jrz8b2k5mpqxisw0r6xk7pzkgzxwi8hj9biy6s6
 /nix/store/13xaszpxxfkv2ragf096xsdhczl98sj6-libasyncns-0.8	sha256:0ssmqk0936cwhk65rllqc1vxbwnh8zc1ncncr6k82194ryaqv92j
 /nix/store/lwhw1qwf51yq3fj9hagijl9a4hc43941-libavc1394-0.5.4	sha256:16rv7a3w8y6ywdgxwbsiwg2hx235vjxm3r74psy0lqgskqvc8x92
 /nix/store/sblk4m181n4pvw6w5rw5kcnhracjlh2v-libavc1394-0.5.4	sha256:1ny5cns5lh3rbl18sb1cqwc3i942v0886l60m7z70q27rizmqppj
@@ -632,7 +627,6 @@
 /nix/store/l0kg9caqvf7rsg4z0idh37id1dn1h4im-libjpeg-turbo-3.2.1-bin	sha256:035nlckpvmad4qhcvsh3dkknpzgg37b8mgrb2by8y3jrvdw41pz4
 /nix/store/s810a0d5hhmajghb1n44ywpg33pryjh7-libjpeg-turbo-3.2.1-man	sha256:1fi753c5ga7q0cmjaaqq1p0q3ikymz8f42pb9z882isafkwnpgm0
 /nix/store/vnzkg94qa5zgr775k5s5vysdhhj4bf0w-libjxl-0.13.0	sha256:0i1mbyz0q20i7d2bvnndppl6zhcazhkzgjci0xgmkddcqbn3qmdk
-/nix/store/lkbpjjwpc2hr32rs9mgjsqpz2cvyhw20-libksba-1.8.1	sha256:154c943kzl8iq0dgpll09dl3vz9fw7kikykfiqrnrrpdlfsvbs9q
 /nix/store/s8sqlbjd85n63m94gfxvjl9zyy14fj29-liblc3-1.1.3	sha256:0r1p2i5bnnblkd0nf45zjpyzs0aj34c0sqiqhk7frw4xv8hwjcy4
 /nix/store/zyhpn7ykan5pn7cjzvd4d82i19vf2538-liblc3-1.1.3	sha256:1kgg6g114b1nq4rrp8m69izcc97azgbqr46dncpj4wpxfiypwawq
 /nix/store/xd7vkicxs0bmzav5487agj450dvq1pvq-liblqr-1-0.4.3	sha256:0yfpcidsp5wq5pkg7rsivccja49nhbsmwcsnsqjc6am70fw72b9v
@@ -715,6 +709,7 @@
 /nix/store/x1qzrvi80hbfzi4b4dxgzq014vq1h0n8-libselinux-3.11	sha256:02hv39zx69358zr3qr2m5cqp7ba3m09c2q9zpr4g91zmbvmb0wv9
 /nix/store/1kpwsq68fd41qbagnmigx4xx7ml05jv0-libshout-2.4.6	sha256:1iz5dmlgy9lvm0avx6xcas0nkawrcsb2a0nb7wv4cq350wg5bnrn
 /nix/store/adlkxk59wb2w3gj5ikzjd4jvshiz1nk9-libshout-2.4.6	sha256:1plj874n7vzqh7kbsdm3ffh8scg6h5ydic4lj94afp28j99lwjpc
+/nix/store/960xj86vxr7nrjqvc9cx7sxjlyhlnsz7-libsideswap-client-0-unstable-2026-09-23	sha256:0vf25is644zd1pl60dd56dz8g23qhxa1qn2n13jar9sdzs12ckj5
 /nix/store/bpk6vb3i5csbd7yvqxhc5xf8d1bmkacg-libsigc++-2.12.1	sha256:02a7kkqmr6gjqgjk1nwd3fv2f067dyls55fy5936agvxsyzckra8
 /nix/store/ky4hd1flgs1bidxcx7p439m80ax0vsyp-libslirp-4.9.8	sha256:005852vy8pnxdlrk7mq8xv50v2g3f2z0hvd45a4rg6kpvap44s2v
 /nix/store/48lhyjb1pb5zn2dks4hpmsfhkfxgryhg-libsm-1.2.6	sha256:14sl8rhgffzdcbldi331dj36gl7i2kkgcn04lzh4ayxhqm2m0k5h
@@ -963,7 +958,6 @@
 /nix/store/vvv8f31r1nza7rxn464d8gscga09p6pj-nodejs-slim-24.22.3-corepack	sha256:0jf914ii67spjcm3n75fpfza9m9dkvp1hrk3dkj2qvzncx413fzf
 /nix/store/64xc55msgy0hkw8i7dkwrhd356vnm6q9-nodejs-slim-24.22.3-npm	sha256:1bxcx74kd0kijcwgpn5aayf7vfsr16mhi4mdf504q3ph8j5nk2ib
 /nix/store/kg5393znnn7y2iffgc4s7q6d9cf5ng6f-noto-fonts-color-emoji-2.051	sha256:101ibfvnq7fm71bvd6ns2md0rbv182q9qd6mbrf9gqvixvnzmc5p
-/nix/store/grpqg96vskmckxg53r29gb5wk6b59jr5-npth-1.8	sha256:0ksfs53vbbn4hw46670l1nmf7lam3xl2734a5wlnfzpg9lz9f9ny
 /nix/store/inx6gwfv90ba541cz617sn10yixrc082-nspr-4.40	sha256:1cnm572whiz5iwmsrryn28dynhwyyp622zcd12vfywsmp9dp4d4k
 /nix/store/k28znksdnm5jcclz5spf4ggsdyx7jfzg-nspr-4.40	sha256:0prvpq37hcgl4p5gw74xzw6f13q050lmgd9n4hvvnfhcqcq8g11f
 /nix/store/72wjcwasd09wgbm1lrbqk079fyz8mpd0-nss-3.125.1	sha256:0m3mlgx283cb9cmyfrfmk699r7r7syf0szid17jmh788d2lkp7jv
@@ -998,7 +992,6 @@
 /nix/store/q908pydp5y0qnssxinkv0k4mr7s8xr1k-openh264-2.6.0	sha256:1s3i5mn8yrrdzvynpkkl4x1v6c77lf26hz6a87w5v4891a7fv6fr
 /nix/store/aappy1mpx30dh291ckmjjcp8k7z7027y-openjpeg-2.5.4	sha256:0vs9fl5gykn7k4gy6sinm6ym1023c05g9sf60qrkxczkg74qfr7f
 /nix/store/n1fx6wn204sj6qmvdq8zdmwwxdrw8g1g-openjpeg-2.5.4	sha256:0pd8hy2z6zhkpsqafq07zi6w1k3civr9hqkf6hiy37k67mk1pj2i
-/nix/store/a6apdb4ncqyczd4xs6v61ch0b61383zb-openldap-2.6.13	sha256:0qsrm7dr384ljqyri6sh6y74xhn7s22l0ids3kb6w7yy6nwirhvn
 /nix/store/4bs9ln08ymfd7zkg2idw089a5dc0i8mk-openresolv-3.17.4	sha256:19bivjsb1z08ky42gfws4spyy86f3gh368mj34h7x061qaqmqfn4
 /nix/store/12v4sdixk0rl5fnqndwg0rmkddx3207i-openslide-4.0.1	sha256:0hdjksmn4h5yzfyq9ca6v711km3rqa4zwj49cwhcj68dppbpy06l
 /nix/store/r8ifq0dl070z8namhk6mirxschy9lc8a-openssh-10.6p2	sha256:1a9x2hkvmfdyx360ynbppsbpqx82xifxs5xmi9y2q8l9kid6zqrl
@@ -1453,7 +1446,7 @@
 /nix/store/b0vcsdcj912i2qijin8gsnajmsw6vyyr-qtwebchannel-6.12.0	sha256:0kanqr2b2sljj684zy4452d588v3b3pylnz3h7988g55f17skqia
 /nix/store/smvnq2bs4wkqssq0l2yxfrhsxm2xz12v-qtwebengine-6.140.0	sha256:007dp9vdxx5f66gaip71lz9nx44db1szgzfi2yy3vnh6vnvr66jl
 /nix/store/gsfz1fl37jpnhsvr71blqqzzl6klq49w-qtwebsockets-6.12.0	sha256:179k1kh3q0w07xkhlpvs25ic07lprhcchxp06scsdj6ncqw83wf3
-/nix/store/rqcjikd6ls32vrxxzlysmaqss6a46vw9-qubes-template-env	sha256:1pc7n8qx666m7bz35nmpq9nflpj5168rh2d1b47xrlf8y7chbi2g
+/nix/store/sc2znx09n61p2bs8n0m7g71s3lqpxjkk-qubes-template-env	sha256:1nfaax45wi4jrvf4qyqprw2vl85xx7qm2d6jlssg91nzvnd8qxvy
 /nix/store/qazvw27mxxxa42r3zj8yphmhn0ny2rka-quiet-9.0.2	sha256:0id9dqaxwyzcf6m4dmf723ps6n6fbclvlcazadjjn2c6pngqqz16
 /nix/store/904bykg73pnnyg32m45ak80jsj0l57rc-quiet-9.0.2-bwrap	sha256:11x6dwbp9d5yn75yfmjd6pvsya721ra6fah0f0kkhsx1r7k59ims
 /nix/store/4ig1kxqajx5ixxdi3ck89j9dl6fvjqqj-quiet-9.0.2-extracted	sha256:05d4pbks05lza3ni72wrib2hmqfscj856snrs5pn991qkq1p04ga
@@ -1514,6 +1507,7 @@
 /nix/store/wm85bqh5djawxnb7hqh9av4szs1gnzrw-shadow-4.20.3-man	sha256:1c288wmmm1k7xjjgrhkz3glhq6jill3y5cx4v44arp1s1lw53fa1
 /nix/store/608icxjz896p869xz5cznmfnf5d7ic6h-shadow-4.20.3-su	sha256:158wcxnyfg5ccmmph02ylcfm9rc6cklhdb5dyfgx4jd54f1nyx5d
 /nix/store/mzhad8wnrys1x4liy8azfarfr2sam3zi-shared-mime-info-2.5.1	sha256:133vp16y44ckzgyjrdi853whipwlnia7vyk4b1cl6vg9sniphwxl
+/nix/store/gphv7qjw8livlxkppicxxa4ryfm8yca8-sideswap-1.9.2	sha256:1qjzwa5ddbdaxkwqigr7y8p54mflwv8ap3cdv8wyddajnxhafqc7
 /nix/store/sz1p1dfjvm9f5lvng2zgz1qqljcsd76g-signal-desktop-8.36.0	sha256:1q61dcnlly8a1zhv99id19r7ackmrlrbhlxfgvv5wikrmp2shhd1
 /nix/store/nckgz749866hbbhhb31330hx0w5llqsw-simdjson-5.1.1	sha256:0s17r33jap73nfahi4vs6g0cxzislrv0dsi3a6dsdidl6lv256g3
 /nix/store/w1jss75yk3m7v77g07jhcx9xasiar104-simdutf-9.3.3	sha256:10wls39a8wqyw5n5fgfw75s3azf50m5y7wqmldd6wg3n6py53r9y
