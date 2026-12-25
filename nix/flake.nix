@@ -2,8 +2,8 @@
   description = "Pinned Nix environment for Qubes templates and Debian servers";
 
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/5845f98838c97f955775009bea141c8e442b692c";
-    rust-overlay.url = "github:oxalica/rust-overlay/620b6d10bec8609fc1978eeab96076a56cbf8221";
+    nixpkgs.url = "github:NixOS/nixpkgs/614be9fb89b9628c6b21e758368c4b2a6213451e";
+    rust-overlay.url = "github:oxalica/rust-overlay/1d4d0e1bdcafcbabe88c47b106d403765008b47e";
     rust-overlay.inputs.nixpkgs.follows = "nixpkgs";
   };
 
@@ -117,7 +117,7 @@
         pkgs.wireguard-tools
         pkgs.nettools
         pkgs.steghide
-        pkgs.mat2
+        #pkgs.mat2
         pkgs.exiftool
         pkgs.sshfs
         pkgs.gocryptfs
@@ -221,7 +221,7 @@
         pkgs.abiword
         pkgs.gnumeric
         pkgs.gnuplot
-        pkgs.electrum
+        #pkgs.electrum
         pkgs.feather
         pkgs.sparrow
         pkgs.sideswap
@@ -239,7 +239,7 @@
         pkgs.quiet
 
         # Games.
-        pkgs.vcmi
+        #pkgs.vcmi
       ];
 
       serverFakeRootEnv = mkFakeRootEnv "debian-server-fake-root" commonFakeRootPaths;
